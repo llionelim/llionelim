@@ -243,4 +243,8 @@ date,metric_id,source_key,value,collected_at,note
 2026-12-07,official_event_players,22eadeae97e4,0.0,2026-12-10T14:20:52+08:00,riftbound_official_players
 2026-12-07,official_events,19a1c0244b23,0.0,2026-12-10T14:20:52+08:00,riftbound_official_events
 2026-12-07,wikipedia_pageviews,c3ebcc905543,157.0,2026-12-08T13:16:29+08:00,wikipedia_pageviews
+2026-12-08,official_event_players,22eadeae97e4,0.0,2026-12-11T16:08:34+08:00,riftbound_official_players
+2026-12-08,official_events,19a1c0244b23,0.0,2026-12-11T16:08:34+08:00,riftbound_official_events
 2026-12-08,wikipedia_pageviews,c3ebcc905543,167.0,2026-12-10T14:20:52+08:00,wikipedia_pageviews
+2026-12-09,wikipedia_pageviews,c3ebcc905543,162.0,2026-12-11T16:08:34+08:00,wikipedia_pageviews
+2026-12-10,wikipedia_pageviews,c3ebcc905543,133.0,2026-12-11T16:08:34+08:00,wikipedia_pageviews
